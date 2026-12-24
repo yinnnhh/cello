@@ -97,10 +97,10 @@ export const botConfig = {
       secondary: "#000000",
 
       // Standard status colors for success/error/warning/info messages.
-      success: "#57F287",
-      error: "#ED4245",
-      warning: "#FEE75C",
-      info: "#3498DB",
+      success: "#7B3F00",
+      error: "#7B3F00",
+      warning: "#7B3F00",
+      info: "#7B3F00",
 
       // Neutral utility colors.
       light: "#7B3F00",

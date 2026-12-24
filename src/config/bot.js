@@ -105,7 +105,7 @@ export const botConfig = {
       // Neutral utility colors.
       light: "#7B3F00",
       dark: "#7B3F00",
-      gray: "#99AAB5",
+      gray: "#7B3F00",
 
       // Discord-style palette shortcuts.
       blurple: "#5865F2",
@@ -117,14 +117,14 @@ export const botConfig = {
 
       // Feature-specific colors.
       giveaway: {
-        active: "#57F287",
-        ended: "#ED4245",
+        active: "#7B3F00",
+        ended: "#7B3F00",
       },
       ticket: {
         open: "#FFFFFF",
-        claimed: "#FAA61A",
-        closed: "#ED4245",
-        pending: "#99AAB5",
+        claimed: "#7B3F00",
+        closed: "#7B3F00",
+        pending: "#7B3F00",
       },
       economy: "#F1C40F",
       birthday: "#E91E63",
@@ -141,12 +141,12 @@ export const botConfig = {
     },
     footer: {
       // Default footer text used in bot embeds.
-      text: "Titan Bot",
+      text: "vesta founded by Yinherer",
       // Footer icon URL (null = no icon).
-      icon: null,
+      icon: https://i.pinimg.com/736x/ce/16/05/ce16057d774f96689f140c0141e2d582.jpg,
     },
     // Default thumbnail URL for embeds (null = no thumbnail).
-    thumbnail: null,
+    thumbnail: https://i.pinimg.com/736x/ce/16/05/ce16057d774f96689f140c0141e2d582.jpg,
     author: {
       // Optional default embed author block.
       name: null,
@@ -161,29 +161,29 @@ export const botConfig = {
   economy: {
     currency: {
       // Currency display name.
-      name: "coins",
+      name: "vestian",
       // Plural display name.
-      namePlural: "coins",
+      namePlural: "vestians",
       // Currency symbol shown in balances.
-      symbol: "$",
+      symbol: "¥",
     },
 
     // Starting balance for new users.
-    startingBalance: 0,
+    startingBalance: 1000,
 
     // Maximum bank amount before upgrades (if upgrades are used).
-    baseBankCapacity: 100000,
+    baseBankCapacity: 1000000,
 
     // Daily reward amount.
-    dailyAmount: 100,
+    dailyAmount: 120-,
 
     // Work command random payout range.
-    workMin: 10,
-    workMax: 100,
+    workMin: 1,
+    workMax: 1000,
 
     // Beg command random payout range.
     begMin: 5,
-    begMax: 50,
+    begMax: 500,
 
     // Command cooldowns (milliseconds).
     cooldowns: {
@@ -194,7 +194,7 @@ export const botConfig = {
     },
 
     // Chance to succeed when robbing (0.4 = 40%).
-    robSuccessRate: 0.4,
+    robSuccessRate: 0.5,
 
     // Jail time after failed rob (milliseconds).
     // 3600000 = 1 hour.

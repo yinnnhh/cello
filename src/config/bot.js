@@ -143,7 +143,7 @@ export const botConfig = {
       // Default footer text used in bot embeds.
       text: "vesta founded by Yinherer",
       // Footer icon URL (null = no icon).
-      icon: https://i.pinimg.com/736x/ce/16/05/ce16057d774f96689f140c0141e2d582.jpg,
+      icon:null.,
     },
     // Default thumbnail URL for embeds (null = no thumbnail).
     thumbnail: https://i.pinimg.com/736x/ce/16/05/ce16057d774f96689f140c0141e2d582.jpg,

@@ -175,8 +175,7 @@ export const botConfig = {
     baseBankCapacity: 1000000,
 
     // Daily reward amount.
-    dailyAmount: 10-,
-
+    dailyAmount: "100-",
     // Work command random payout range.
     workMin: 1,
     workMax: 100,

@@ -175,15 +175,15 @@ export const botConfig = {
     baseBankCapacity: 1000000,
 
     // Daily reward amount.
-    dailyAmount: 120-,
+    dailyAmount: 100-,
 
     // Work command random payout range.
     workMin: 1,
-    workMax: 1000,
+    workMax: 100,
 
     // Beg command random payout range.
     begMin: 5,
-    begMax: 500,
+    begMax: 50,
 
     // Command cooldowns (milliseconds).
     cooldowns: {
@@ -194,7 +194,7 @@ export const botConfig = {
     },
 
     // Chance to succeed when robbing (0.4 = 40%).
-    robSuccessRate: 0.5,
+    robSuccessRate: 0.4,
 
     // Jail time after failed rob (milliseconds).
     // 3600000 = 1 hour.

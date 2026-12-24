@@ -24,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "custom status", // required by Discord API, not shown in the client
-        state: "/vesta/cello",     // this is what people actually see
+        state: "/help to check all cmds",     // this is what people actually see
         type: 4,               // Custom
       },
     ],

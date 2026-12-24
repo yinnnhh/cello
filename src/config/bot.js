@@ -103,8 +103,8 @@ export const botConfig = {
       info: "#3498DB",
 
       // Neutral utility colors.
-      light: "#FFFFFF",
-      dark: "#202225",
+      light: "#7B3F00",
+      dark: "#7B3F00",
       gray: "#99AAB5",
 
       // Discord-style palette shortcuts.
